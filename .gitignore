@@ -150,4 +150,4 @@ multirun/
 .vscode/
 
 # Data cleaning output
-src/basic_cleaning/cleaned_sample.csv
+src/basic_cleaning/clean_sample.csv
