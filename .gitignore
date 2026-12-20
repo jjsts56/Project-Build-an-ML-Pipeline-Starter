@@ -148,3 +148,6 @@ multirun/
 
 # VS Code project settings
 .vscode/
+
+# Data cleaning output
+src/basic_cleaning/cleaned_sample.csv
