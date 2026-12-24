@@ -151,3 +151,6 @@ multirun/
 
 # Data cleaning output
 src/basic_cleaning/clean_sample.csv
+
+# Generated random forest configuration
+/rf_config.json
